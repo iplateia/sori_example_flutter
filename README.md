@@ -3,9 +3,12 @@
 Minimal Flutter app that uses `sorisdk_flutter` to listen for SORI audio
 recognition events and render recognized campaigns as cards.
 
+The example locks `sorisdk_flutter` to 0.7.2 from pub.dev. This release
+bundles SORI SDK 5.4.1 for both Android and iOS.
+
 ## Requirements
 
-- Flutter 3.3.0 or later
+- Flutter with Dart `^3.11.0` (tested with Flutter 3.41.1)
 - Android Studio with its bundled JDK 25 runtime
 - Android API level 24 or later
 - iOS 13.0 or later

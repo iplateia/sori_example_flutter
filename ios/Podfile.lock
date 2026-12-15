@@ -1,6 +1,6 @@
 PODS:
   - Flutter (1.0.0)
-  - sorisdk_flutter (0.5.1):
+  - sorisdk_flutter (0.7.2):
     - Flutter
 
 DEPENDENCIES:
@@ -15,7 +15,7 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
-  sorisdk_flutter: 0b44090f7182e804ff3e6237e8c45091ca870ded
+  sorisdk_flutter: 994f16c63d1a8ccf32143b465249f4261bbd257a
 
 PODFILE CHECKSUM: f8c2dcdfb50bb67645580d28a6bf814fca30bdec
 
