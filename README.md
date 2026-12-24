@@ -3,8 +3,8 @@
 Minimal Flutter app that uses `sorisdk_flutter` to listen for SORI audio
 recognition events and render recognized campaigns as cards.
 
-The example locks `sorisdk_flutter` to 0.7.2 from pub.dev. This release
-bundles SORI SDK 5.4.1 for both Android and iOS.
+The lockfile selects [`sorisdk_flutter` 0.7.4](https://pub.dev/packages/sorisdk_flutter/versions/0.7.4)
+from pub.dev. It bundles SORI SDK 5.4.3 for both Android and iOS.
 
 ## Requirements
 
@@ -62,5 +62,13 @@ The main implementation is in `lib/main.dart`.
 - Renders `event.campaign` or campaign payloads as cards with image, title,
   description, marker, and action affordance.
 - Calls `handleActionUrl()` when a campaign card with an action URL is tapped.
+
+### Microphone recovery
+
+A long session may emit `STARTED` only once. Keep listening to
+`recognizer.events` throughout the session. If the SDK recovers microphone
+input, it continues delivering results through the same subscription.
+If recovery fails permanently, the SDK sends an `error` event followed by
+`stateChanged` with `STOPPED`. Tap the mic button to start again.
 
 Reference: <https://docs.soriapi.com/integration/flutter>

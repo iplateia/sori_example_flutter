@@ -153,10 +153,10 @@ packages:
     dependency: "direct main"
     description:
       name: sorisdk_flutter
-      sha256: c81ed89918f3385bdc83994c83949fc67bc3426d4f64c5463ff7e19d5878a946
+      sha256: "64cf2130dbd23aa85f1ebadd25e463ffa663a80362318f16abae7913018cc51f"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.2"
+    version: "0.7.4"
   source_span:
     dependency: transitive
     description:
